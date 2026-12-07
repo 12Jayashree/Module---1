@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple income and expense tracker to manage daily finances.">
+    <title>Income & Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Income & Expense Tracker</h1>
+        <p>Manage your money smartly and easily.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Summary Section -->
+        <section class="summary-section" aria-label="Financial summary">
+
+            <article class="summary-card income-card">
+                <h2>Total Income</h2>
+                <p id="total-income">₹0.00</p>
+            </article>
+
+            <article class="summary-card expense-card">
+                <h2>Total Expenses</h2>
+                <p id="total-expense">₹0.00</p>
+            </article>
+
+            <article class="summary-card balance-card">
+                <h2>Balance</h2>
+                <p id="total-balance">₹0.00</p>
+            </article>
+
+        </section>
+
+        <!-- Add Transaction Section -->
+        <section class="form-section">
+
+            <h2>Add Transaction</h2>
+
+            <form id="transaction-form" novalidate>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <input
+                        type="text"
+                        id="description"
+                        placeholder="Enter description"
+                        maxlength="60"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Amount (₹)</label>
+                    <input
+                        type="number"
+                        id="amount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="type">Transaction Type</label>
+                    <select id="type" required>
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="Salary">Salary</option>
+                        <option value="Business">Business</option>
+                        <option value="Food">Food</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Education">Education</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Transaction Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <button type="submit" class="add-btn">
+                    Add Transaction
+                </button>
+
+                <p id="error-message" class="error-message"
+                   role="alert" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Transaction History -->
+        <section class="history-section">
+
+            <div class="history-heading">
+                <h2>Transaction History</h2>
+
+                <div class="filter-group">
+                    <label for="filter">Filter:</label>
+                    <select id="filter">
+                        <option value="all">All Transactions</option>
+                        <option value="income">Income Only</option>
+                        <option value="expense">Expenses Only</option>
+                    </select>
+                </div>
+            </div>
+
+            <ul id="transaction-list" aria-label="Transaction history">
+            </ul>
+
+            <p id="empty-message" class="empty-message">
+                No transactions yet. Add your first transaction!
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Income & Expense Tracker | Module 1 Project</p>
+    </footer>
+
+</body>
+</html>
