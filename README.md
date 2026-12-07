@@ -72,8 +72,8 @@ debugging assistance and understanding project concepts.
 The code was reviewed and tested during development.
 
 ## Screenshots
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 192940" src="https://github.com/user-attachments/assets/82035f55-77b4-4e4a-859d-a66bccae3348" />
 
-Project output screenshots are available in the screenshots folder.
 
 ## Live Demo
 
